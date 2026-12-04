@@ -1,2 +1,2 @@
 # IT Troubleshooting
-My IT Troubleshooting experience with the help of AI
+Hands-on IT troubleshooting and infrastructure projects, developed with AI-assisted guidance and practical testing.
